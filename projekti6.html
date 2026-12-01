@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <title>Arto Seppänen — Senior UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google Analytics seuranta (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K0N491SN1D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K0N491SN1D');
+  </script>
+
+</head>
+<body>
+<a href="#esittely" class="skip-link">Hyppää osaamiseen</a>
+
+<!-- NAV -->
+<nav>
+  <a href="../#hero" class="nav-logo">Arto Seppänen</a>
+  <ul class="nav-links">
+    <li><a href="../#esittely">Osaaminen</a></li>
+    <li><a href="../#tyokokemus">Työkokemus</a></li>
+    <li><a href="../#portfolio">Portfolio</a></li>
+    <li><a href="../#palautteita">Palautteita</a></li>
+    <li><a href="../#yhteys">Yhteys</a></li>
+  </ul>
+  <button class="hamburger" id="ham" aria-label="Avaa valikko">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<nav class="mobile-menu" id="mob" aria-label="Navigaatio" aria-hidden="true">
+  <a href="../#esittely" class="mob-link">Osaaminen</a>
+  <a href="../#tyokokemus" class="mob-link">Työkokemus</a>
+  <a href="../#portfolio" class="mob-link">Portfolio</a>
+  <a href="projekti4.html" class="mob-link sublevel">Design system</a>
+  <a href="projekti1.html" class="mob-link sublevel">Oma opintopolku</a>
+  <a href="projekti2.html" class="mob-link sublevel">Wärtsilä FOS</a>
+  <a href="projekti3.html" class="mob-link sublevel">ELSA-palvelu</a>
+  <a href="projekti5.html" class="mob-link sublevel">Lounas-sovellus</a>
+  <a href="projekti6.html" class="mob-link sublevel activesub">Kuntainfo</a>
+  <a href="../#palautteita" class="mob-link">Palautteita</a>
+  <a href="../#yhteys" class="mob-link">Yhteys</a>
+</nav>
+
+<main id="main-content">
+
+
+
+  <!-- HERO -->
+  <section id="esittely" class="portfolio project6">
+
+  <div class="contentwrapper">
+
+
+    <div class="hero-content-portfolio">
+      <h1>Kuntainfo: kunnan päätökset ja kaavoitus yhdessä paikassa, selkokielellä</h1>
+	</div>
+
+  </div>
+  </section>
+
+  <!-- projektiesittely -->
+  <section id="palvelun-esittely">
+  <div class="contentwrapper">
+
+<h2>Kuntainfo-palvelu</h2>
+	<p class="hero-sub">Kuntainfo kokoaa kunnan päätökset ja asemakaavoituksen yhteen paikkaan. Tieto esitetään selkokielellä ja visuaalisesti.</p>
+	<ul>
+		<li>Kunnan päätökset ja asemakaavat ovat julkisia, mutta ne ovat hajallaan eri järjestelmissä ja eri muodoissa.</li>
+		<li>Kuntainfo näyttää kotikunnan ajankohtaiset päätökset ja asemakaavat yhdessä näkymässä.</li>
+		<li>Asemakaavat näkyvät kartalla, joten alueen kaavoitusta on helppo tutkia paikan, jopa oman postinumeron mukaan.</li>
+	</ul>
+
+   </div>
+  </section>
+
+ <section id="tumma">
+  <div class="contentwrapper">
+
+<h2>Haaste</h2>
+<p class="hero-sub">Kunnan tieto on pirstaleista, eikä sitä ole helppo lukea.</p>
+
+<p>Saman asian päätökset, pöytäkirjat ja asemakaavat löytyvät eri paikoista ja eri muodoissa. Esitystapa on usein pitkä ja hallinnollinen, joten tiedon etsiminen, tulkinta ja ymmärtäminen vie paljon aikaa.</p>
+<p>Käyttäjän tarve on yksinkertainen: haluan tietää, mitä kotikunnassani tapahtuu, miten se koskee minua ja mihin voin vaikuttaa. Nykyiset palvelut eivät tähän vastaa.</p>
+
+
+
+<h2 class="space">Ratkaisu ja lähestymistapani</h2>
+<p class="hero-sub">Tiedot kootaan yhteen, ja niiden lukeminen tehdään helpoksi.</p>
+	<ul>
+		<li>Päätökset tulevat kuntien julkaisemista pöytäkirjoista ja päätöstietojärjestelmistä. Asemakaavat tulevat kuntien avoimista asemakaavatiedoista.</li>
+		<li>Päätökset ja pykälät tiivistetään tekoälyllä. Tekoälylle on annettu tarkat ohjeet: tiivistys kertoo, mitä päätettiin ja mitä se tarkoittaa asukkaalle. Henkilötietoja ei laiteta tiivistyksiin, ja aina tarjotaan linkki alkuperäiseen lähdeasiakirjaan.</li>
+		<li>Tiedot päivittyvät itsestään. Taustalla Cloudflare Workers hakee uudet kokoukset ja asemakaavat, ja ne tallennetaan Cloudflaren tietokantaan. Manuaalista päivitystä ei tarvita.</li>
+		<li>Käyttökokemus on suunniteltu erikseen mobiiliin ja desktopiin, koska kuntalaisen asiointi tapahtuu molemmilla.</li>
+		<li>Kartta tekee asemakaavoista tutkittavia: näet, missä kaava sijaitsee ja missä vaiheessa se on.</li>
+	</ul>
+
+   </div>
+  </section>
+
+ <section id="vaalea">
+  <div class="contentwrapper">
+
+	<h2>Lopputulos</h2>
+
+
+ <div class="konkreatia esittely-cols">
+      <div class="esittely-col">
+	   <div class="esittely-stat"><img src="sparkle.svg" aria-hidden="true"/></div>
+	  <h4>Tekoäly tiivistää</h4>
+       <p>Pitkät päätökset muuttuvat muutamaksi lauseeksi. Alkuperäinen teksti on aina saatavilla.</p>
+	   <p></p>
+      </div>
+       <div class="esittely-col">
+	   <div class="esittely-stat"><img src="monitor-smartphone.svg" aria-hidden="true"/></div>
+	     <h4>Toimii kaikilla laitteilla</h4>
+		<p>Sama tieto on sovitettu sekä mobiiliin että työpöydälle.</p>
+      </div>
+      <div class="esittely-col">
+	   <div class="esittely-stat"><img src="user-search.svg" aria-hidden="true"/></div>
+	     <h4>Tieto löytyy alueittain</h4>
+		<p>Kartta ja hakukenttä auttavat löytämään oman kunnan ja osoitteen asiat.</p>
+      </div>
+	</div>
+
+	<h2 class="space">Opin samalla</h2>
+	<p>Konseptointi- ja suunnitteliprojekti oli minulle myös toteutustekninen oppimismatka. Opettelin Cloudflaren tietokantoja ja Workereita, jotka hakevat tiedon taustalla ilman manuaalista päivitystä. Käytännön ongelmat, kuten rajapintojen muodot, aikarajat ja päiväkohtaiset käyttörajat, kouluttivat tekijää.</p>
+	<p>Palvelu voisi käytännössä rahoittua mainostuloilla, jolloin saataisiin katettua kulut tehokkaampaan tiedonhakuun/Workers-palveluun tai parempiin omiin sisältöihin/tekoälytiivistyksiin.</p>
+
+   <h2 class="space">Työnäytteitä</h2>
+
+    <h3>Kuntainfo etusivu</h3>
+	<img class="portfoliokuva" src="kuntainfodesktop.png" alt="Kuntainfo-palvelun etusivu: haku, kunnat ja Päätökset- ja Asemakaavoitus-kortit">
+	<img class="portfoliokuva" src="kuntainfomobile1.jpg" alt="Kuntainfo-palvelun etusivu: mobiili">
+	
+	<h3>Kunnan päätökset</h3>
+	<img class="portfoliokuva" src="kuntainfodesktop1.jpg" alt="Kuntainfo-palvelun Päätökset">
+	<img class="portfoliokuva" src="kuntainfomobile2.jpg" alt="Päätösten mobiilitaitto">
+	
+    <h3>Kunnan asemakaavat</h3>
+	<img class="portfoliokuva" src="kuntainfodesktop2.jpg" alt="Kuntainfo-palvelun Asemakaavoitus">
+	<img class="portfoliokuva" src="kuntainfodesktop3.jpg" alt="Asemakaavoituksen full screen mode ">
+	<img class="portfoliokuva" src="kuntainfomobile3.jpg" alt="Asemakaavoituksen mobiilitaitto">
+		<img class="portfoliokuva" src="kuntainfomobile4.jpg" alt="Asemakaavoituksen full screen mode mobiilissa">
+
+
+<a href="../#portfolio" class="portfolio-link">← Portfolioon</a>
+
+
+    </div>
+  </section>
+
+
+
+</main>
+
+<footer>
+  <p>© 2026 Arto Seppänen </p>
+  </footer>
+
+<script>
+  /* ── Hamburger ── */
+  const ham  = document.getElementById('ham');
+  const mob  = document.getElementById('mob');
+  const mobs = document.querySelectorAll('.mob-link');
+
+  function closeMenu() {
+    ham.classList.remove('open');
+    mob.classList.remove('open');
+    mob.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  ham.addEventListener('click', () => {
+    const isOpen = mob.classList.toggle('open');
+    mob.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+    ham.classList.toggle('open');
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  mobs.forEach(l => l.addEventListener('click', closeMenu));
+
+  /* ── Scrollspy ── */
+  const sections  = document.querySelectorAll('section[id]');
+  const navLinks  = document.querySelectorAll('.nav-links a');
+  const mobLinks  = document.querySelectorAll('.mob-link');
+
+  function setActive(id) {
+    navLinks.forEach(l => {
+      l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+    });
+    mobLinks.forEach(l => {
+      l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+    });
+  }
+
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) setActive(e.target.id);
+    });
+  }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+
+  sections.forEach(s => spy.observe(s));
+</script>
+</body>
+</html>

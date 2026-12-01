@@ -25,6 +25,7 @@
 	#esittely.portfolio.project1 {background:linear-gradient(to right top, #38438b, #944b94, #d75a88); }	
 	#esittely.portfolio.project2 {background:linear-gradient(to left bottom, #00bf98, #00a79b, #008f95, #007687, #235e72, #2f4858); }
 	#esittely.portfolio.project3 {background:linear-gradient(to left bottom, #00a1ba, #0c92c4, #00455c);}
+	#esittely.portfolio.project6 {background:linear-gradient(to right top, #13303a, #1d5a66, #2a8a88);}
 
 
 
@@ -181,7 +182,8 @@
       position: fixed;
       inset: 56px 0 0;
       background: var(--link);
-	  height: 417px;
+      overflow-y: auto;
+      height: auto;
       z-index: 199;
       display: none;
       flex-direction: column;
